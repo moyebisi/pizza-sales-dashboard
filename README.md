@@ -27,7 +27,7 @@ Full-year (Jan–Dec 2015) sales analysis covering revenue, order volume, catego
 
 ## SQL Queries
 
-See `Pizza_Sql_queries.docx` for the full set of queries used, including:
+See [`pizza_sales_queries.sql`](pizza_sales_queries.sql) for the full set of queries used, including:
 - Core KPIs (total revenue, average order value, total pizzas sold, total orders, average pizzas per order)
 - Daily and monthly order trends
 - Sales percentage by category and size
